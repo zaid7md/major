@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/priyanshubutola/Documents/playground/major/ClassroomX_client log --oneline -20)",
+      "Bash(git -C /Users/priyanshubutola/Documents/playground/major/ClassroomX_client diff --name-status HEAD)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
